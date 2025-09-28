@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1",
+    "name": "Rajesh Kumar",
+    "phone": "+91-9876543210",
+    "skills": ["Engine Repair", "Battery Jump", "Tire Change"],
+    "location": {
+      "latitude": 28.6139,
+      "longitude": 77.2090
+    },
+    "verified": true,
+    "available": true,
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "name": "Amit Singh",
+    "phone": "+91-9876543211",
+    "skills": ["Brake Repair", "Oil Change", "AC Repair"],
+    "location": {
+      "latitude": 28.6129,
+      "longitude": 77.2080
+    },
+    "verified": true,
+    "available": true,
+    "rating": 4.2
+  },
+  {
+    "id": "3",
+    "name": "Suresh Patel",
+    "phone": "+91-9876543212",
+    "skills": ["Electrical Issues", "Starter Problems", "Alternator Repair"],
+    "location": {
+      "latitude": 28.6149,
+      "longitude": 77.2100
+    },
+    "verified": true,
+    "available": false,
+    "rating": 4.8
+  },
+  {
+    "id": "4",
+    "name": "Vinod Sharma",
+    "phone": "+91-9876543213",
+    "skills": ["Fuel System", "Carburetor Cleaning", "Injection Issues"],
+    "location": {
+      "latitude": 28.6119,
+      "longitude": 77.2070
+    },
+    "verified": true,
+    "available": true,
+    "rating": 4.3
+  }
+]
