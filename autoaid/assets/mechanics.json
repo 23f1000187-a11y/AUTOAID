@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Ravi Kumar",
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "skills": ["Engine", "Battery"],
+    "phone": "9876543210"
+  },
+  {
+    "id": "2",
+    "name": "Amit Singh",
+    "latitude": 28.7041,
+    "longitude": 77.1025,
+    "skills": ["Tires", "Brakes"],
+    "phone": "9123456780"
+  }
+]
